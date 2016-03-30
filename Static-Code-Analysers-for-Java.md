@@ -16,3 +16,9 @@
 ## Tutorials
 
 * http://zeroturnaround.com/rebellabs/developers-guide-static-code-analysis-findbugs-checkstyle-pmd-coverity-sonarqube/
+
+### Articles on building a SCA tool
+
+* http://stackoverflow.com/questions/4468309/how-to-build-a-static-code-analysis-tool
+* http://zeroturnaround.com/rebellabs/developers-guide-static-code-analysis-findbugs-checkstyle-pmd-coverity-sonarqube/
+* 
