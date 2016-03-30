@@ -12,6 +12,12 @@
 * http://classycle.sourceforge.net/
 * http://www8.hp.com/us/en/software-solutions/application-security/index.html
 
+### Parser, Lexer, Data flow analysers, etc...
+
+* https://github.com/javaparser/javaparser/wiki/Manual
+* http://www.semanticdesigns.com/Products/FrontEnds/JavaFrontEnd.html
+* http://sable.github.io/soot/ **(HOT!)**
+
 
 ## Tutorials
 
@@ -21,4 +27,4 @@
 
 * http://stackoverflow.com/questions/4468309/how-to-build-a-static-code-analysis-tool
 * http://zeroturnaround.com/rebellabs/developers-guide-static-code-analysis-findbugs-checkstyle-pmd-coverity-sonarqube/
-* 
+* http://opensourceforu.efytimes.com/2011/09/joy-of-programming-technology-behind-static-analysis-tools/
